@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Lacerda, Fernandes e Sousa — Sociedade de Advogados"
+  description="Sociedade de advogados com atuação em direito tributário, empresarial, administrativo e societário. Fale com um advogado."
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Sociedade de Advogados</p>
+        <h1>Direito com estratégia, clareza e consequência.</h1>
+        <p>
+          Assessoria jurídica para empresas e pessoas em decisões que envolvem patrimônio,
+          contratos, tributos e relações com o poder público.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contato">Fale com um advogado</a>
+          <a class="btn btn-ghost" href="#atuacao">Conheça a atuação</a>
+        </div>
+      </div>
+      <div class="card" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18); color: var(--white);">
+        <p class="eyebrow" style="margin: 0 0 10px;">Prévia técnica</p>
+        <p style="margin: 0; color: rgba(255,255,255,.78); font-size: 14px;">
+          Estrutura inicial do frontend headless. O design final, o logo em vetor e o conteúdo
+          aprovado entram na próxima etapa.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="atuacao">
+    <div class="wrap">
+      <h2>Atuação</h2>
+      <p class="section-lead">Áreas estruturadas para responder a decisões jurídicas de alta consequência.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Tributário</h3>
+          <p>Planejamento, contencioso administrativo e judicial, restituição e compensação.</p>
+        </article>
+        <article class="card">
+          <h3>Empresarial</h3>
+          <p>Contratos, disputas comerciais e estruturação de relações societárias.</p>
+        </article>
+        <article class="card">
+          <h3>Administrativo</h3>
+          <p>Licitações, contratos públicos, defesa em processos sancionatórios e compliance.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="escritorio">
+    <div class="wrap">
+      <h2>Escritório</h2>
+      <p class="section-lead">
+        Uma sociedade de advogados construída sobre experiência prática, visão de negócio e
+        atenção ao detalhe. O conteúdo institucional e as fotos dos sócios entram na etapa de design.
+      </p>
+      <div class="notice">
+        Espaço reservado para a apresentação dos sócios, formação, OAB e experiência.
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="publicacoes">
+    <div class="wrap">
+      <h2>Publicações</h2>
+      <p class="section-lead">Artigos e textos jurídicos publicados pela sociedade.</p>
+      <div class="notice">
+        A lista será alimentada pelo WordPress em <code>cms.mesquitaelacerda.com.br</code> via REST API.
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="contato">
+    <div class="wrap contact">
+      <div>
+        <h2>Contato</h2>
+        <p class="section-lead">
+          Envie uma mensagem com o assunto da sua consulta. O formulário definitivo gravará o
+          contato no painel e enviará por SMTP, com consentimento LGPD.
+        </p>
+        <p><strong>E-mail:</strong> contato@mesquitaelacerda.com.br</p>
+        <p><strong>Telefone/WhatsApp:</strong> a confirmar</p>
+        <p><strong>Endereço:</strong> a confirmar</p>
+      </div>
+      <form class="card" method="post" action="#" aria-describedby="form-note">
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+        </div>
+        <p id="form-note" class="notice" style="margin: 0 0 14px;">
+          Prévia: o envio será ativado quando o endpoint e o SMTP estiverem validados.
+        </p>
+        <button class="btn btn-primary" type="submit" disabled>Enviar mensagem</button>
+      </form>
+    </div>
+  </section>
+</Base>

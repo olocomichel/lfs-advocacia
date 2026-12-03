@@ -1,0 +1,57 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'Lacerda, Fernandes e Sousa — Sociedade de Advogados.' } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://lfsadvogados.com.br');
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta name="theme-color" content="#011240" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Lacerda, Fernandes e Sousa — início">
+          <span class="brand-mark" aria-hidden="true">LFS</span>
+          <span>
+            <span class="brand-name">Lacerda, Fernandes e Sousa</span>
+            <span class="brand-sub">Sociedade de Advogados</span>
+          </span>
+        </a>
+        <nav class="nav" aria-label="Navegação principal">
+          <a href="#atuacao">Atuação</a>
+          <a href="#escritorio">Escritório</a>
+          <a href="#publicacoes">Publicações</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© {new Date().getFullYear()} Lacerda, Fernandes e Sousa — Sociedade de Advogados</span>
+        <span>OAB/UF · Política de Privacidade · LGPD</span>
+      </div>
+    </footer>
+  </body>
+</html>
