@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato | Lacerda, Fernandes e Sousa</title>
+  <meta name="description" content="Entre em contato com a Lacerda, Fernandes e Sousa — Sociedade de Advogados.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span>Sociedade de Advogados</span>
+      <span>Atendimento mediante agendamento</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-lockup" href="index.html">
+        <img class="brand-logo" src="assets/logo-lfs-header.jpg" alt="Lacerda, Fernandes e Sousa — Sociedade de Advogados" width="1392" height="772">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="escritorio.html">Escritório</a></li>
+          <li><a href="atuacao.html">Atuação</a></li>
+          <li><a href="fundadores.html">Fundadores</a></li>
+          <li><a href="publicacoes.html">Publicações</a></li>
+          <li><a href="consultoria.html">Consultoria</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+
+      <details class="nav-mobile">
+        <summary class="nav-mobile__toggle">Menu</summary>
+        <nav class="nav-mobile__panel" aria-label="Navegação móvel">
+          <ul class="nav-mobile__list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="escritorio.html">Escritório</a></li>
+            <li><a href="atuacao.html">Atuação</a></li>
+            <li><a href="fundadores.html">Fundadores</a></li>
+            <li><a href="publicacoes.html">Publicações</a></li>
+            <li><a href="consultoria.html">Consultoria</a></li>
+            <li><a href="contato.html" aria-current="page">Contato</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow--on-navy">Atendimento</p>
+        <h1 class="page-hero__title">Contato</h1>
+        <p class="page-hero__lead">Envie sua mensagem pelo formulário ou utilize nossos canais institucionais.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-label="Contato">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2 style="margin: 0; font-family: var(--font-serif); color: var(--navy-950);">Canais do escritório</h2>
+            <p class="contact-note" style="margin-top: 0.5rem;">Canais institucionais do escritório.</p>
+            <ul class="info-stack">
+              <li><strong>E-mail</strong><span><a href="mailto:contato@lfsadvogados.com.br">contato@lfsadvogados.com.br</a></span></li>
+              <li><strong>Endereço</strong><span>SHS Quadra 06, Bloco A, Sala 501 — Conjunto Brasil 21, Brasília/DF</span></li>
+            </ul>
+            <p class="contact-note">Atendimento mediante análise e agendamento prévio. Não envie documentos confidenciais pelo formulário.</p>
+          </div>
+
+          <form action="mailto:contato@lfsadvogados.com.br" method="post" enctype="text/plain" aria-label="Formulário de contato">
+            <div class="form-grid">
+              <div class="field">
+                <label for="nome">Nome completo *</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="email">E-mail *</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="telefone">Telefone / WhatsApp</label>
+                  <input id="telefone" name="telefone" type="tel" autocomplete="tel">
+                </div>
+              </div>
+              <div class="field">
+                <label for="area">Área de interesse *</label>
+                <select id="area" name="area" required>
+                  <option value="">Selecione uma área</option>
+                  <option value="empresarial">Direito Empresarial</option>
+                  <option value="tributario">Direito Tributário</option>
+                  <option value="societario">Direito Societário</option>
+                  <option value="civel">Direito Cível</option>
+                  <option value="trabalhista">Direito Trabalhista</option>
+                  <option value="administrativo">Direito Administrativo</option>
+                  <option value="consultoria">Consultoria Preventiva</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="mensagem">Resumo da demanda *</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+              </div>
+              <div class="sr-only" aria-hidden="true">
+                <label for="website">Não preencher</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="lgpd-box">
+                <input id="lgpd" name="lgpd" type="checkbox" required>
+                <label for="lgpd">Concordo com o uso destes dados exclusivamente para retorno do meu contato.</label>
+              </div>
+              <div>
+                <button class="btn btn--navy" type="submit">Enviar solicitação</button>
+                <p class="contact-note" style="margin: 0.75rem 0 0;">O envio abre seu aplicativo de e-mail. Se preferir, escreva para <a href="mailto:contato@lfsadvogados.com.br">contato@lfsadvogados.com.br</a>.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="assets/logo-lfs-header.jpg" alt="Lacerda, Fernandes e Sousa — Sociedade de Advogados" width="1392" height="772">
+        </div>
+        <div>
+          <h2>Páginas</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="escritorio.html">Escritório</a></li>
+            <li><a href="atuacao.html">Atuação</a></li>
+            <li><a href="fundadores.html">Fundadores</a></li>
+            <li><a href="publicacoes.html">Publicações</a></li>
+            <li><a href="consultoria.html">Consultoria</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Atendimento</h2>
+          <ul>
+            <li>SHS Quadra 06, Bloco A, Sala 501 — Conjunto Brasil 21, Brasília/DF</li>
+            <li><a href="mailto:contato@lfsadvogados.com.br">contato@lfsadvogados.com.br</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Conformidade</h2>
+          <ul>
+            <li>Conteúdo estritamente informativo, nos termos do Provimento CFOAB nº 205/2021.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Lacerda, Fernandes e Sousa — Sociedade de Advogados.</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var form = document.querySelector('form[aria-label="Formulário de contato"]');
+      if (!form) return;
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var data = new FormData(form);
+        var subject = 'Contato pelo site — ' + (data.get('area') || 'Assunto');
+        var body = [
+          'Nome: ' + (data.get('nome') || ''),
+          'E-mail: ' + (data.get('email') || ''),
+          'Telefone: ' + (data.get('telefone') || ''),
+          'Área: ' + (data.get('area') || ''),
+          '',
+          data.get('mensagem') || ''
+        ].join('\n');
+        window.location.href = 'mailto:contato@lfsadvogados.com.br?subject=' +
+          encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      });
+    }());
+  </script>
+</body>
+</html>

@@ -1,46 +1,25 @@
-# LFS Advocacia — frontend headless
+# LFS Advocacia — site institucional
 
-Frontend estático em Astro para **Lacerda, Fernandes e Sousa — Sociedade de Advogados**.
-O CMS WordPress fica em `cms.mesquitaelacerda.com.br`; o site público vai para `lfsadvogados.com.br`.
+Site estático multipágina da **Lacerda, Fernandes e Sousa — Sociedade de Advogados**, publicado em `lfsadvogados.com.br` pelo GitHub Pages.
 
-## Desenvolvimento
+## Estrutura
 
-```sh
-npm install
-npm run dev
-```
+- `site/` — site publicado: sete páginas HTML, `styles.css` e imagens locais.
+- `.github/workflows/deploy.yml` — publica `site/` no GitHub Pages a cada push na `main`.
 
-## Build
+As páginas são: Início, Escritório, Atuação, Fundadores, Publicações, Consultoria e Contato.
 
-```sh
-npm run build
-npm run preview
-```
+## Publicação
 
-## Deploy
+1. Edite os arquivos em `site/`.
+2. Faça commit e push na `main`.
+3. O workflow **Deploy to GitHub Pages** publica a pasta `site/`.
 
-O workflow `.github/workflows/deploy.yml` publica no GitHub Pages a cada push na `main`.
-O repositório precisa ter Pages configurado com **Source: GitHub Actions**.
+O domínio personalizado `lfsadvogados.com.br` está configurado em Settings → Pages. O `www` usa CNAME para `olocomichel.github.io` e o apex usa os quatro IPs do GitHub Pages.
 
-## DNS do domínio novo
+## Conteúdo e pendências
 
-No registro.br, para `lfsadvogados.com.br`:
-
-- Apex `A`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-- `www` `CNAME`: `olocomichel.github.io`
-- No GitHub: Settings → Pages → Custom domain `lfsadvogados.com.br` e **Enforce HTTPS**.
-
-Enquanto o DNS não propaga, o site fica em `https://olocomichel.github.io/lfs-advocacia/`.
-
-## CMS e formulário
-
-- WordPress: `cms.mesquitaelacerda.com.br` (a criar no HostGator).
-- REST API usada no build para páginas e publicações.
-- Formulário: endpoint próprio `ml-contatos` no CMS, com CORS para `https://lfsadvogados.com.br`, gravação no banco e SMTP Titan.
-- E-mail de resposta: Titan Webmail (link no admin).
-
-## Marca
-
-- Logo recebido em `../brand/logo-lfs.jpeg`; aguardando vetor/PNG transparente.
-- Paleta inicial: navy `#011240`, branco `#FFFFFF`, prata `#CCCCCC`.
-- O placeholder atual é uma prévia técnica; o design final será aprovado antes da virada.
+- Fundadores: Dr. Fernando Lacerda (OAB 79.124), Dr. José Lacerda (OAB 1.390), Dr. Vinicius Fernandes e Dra. Cinthya Sousa. Faltam as OABs de Vinicius e Cinthya e as biografias de José, Vinicius e Cinthya.
+- Publicações: página com aviso "em breve"; o conteúdo antigo não foi republicado.
+- Contato: formulário abre o aplicativo de e-mail para `contato@lfsadvogados.com.br` (sem backend). Política de Privacidade e Aviso Legal ainda precisam ser publicados.
+- O scaffold Astro anterior (`src/`, `package.json`) permanece no repositório, mas não é mais usado no deploy.
