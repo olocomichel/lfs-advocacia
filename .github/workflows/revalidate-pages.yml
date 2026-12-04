@@ -1,6 +1,8 @@
 name: Revalidate Pages domain
 
 on:
+  push:
+    paths: [".revalidate-pages"]
   workflow_dispatch:
 
 permissions:
